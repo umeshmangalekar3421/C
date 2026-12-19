@@ -3,8 +3,8 @@
 #include <stdint.h>
 
 int main (void){
-    uint32_t num= 1u;
-    num =(num<<32);
-    printf("num value is %u",(unsigned)num);
+    int32_t num= -4444;
+    num =(num>>16);
+    printf("num value is %d",num);
     return 0;
 }
