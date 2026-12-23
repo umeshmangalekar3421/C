@@ -28,7 +28,7 @@
 // Input: enable = 0, mode = 1, speed = 3
 // Output: 26
 // (Binary: 0000 0000 0001 1010)
-Code
+// Code
 
 #include <stdio.h>
 #include <stdint.h>

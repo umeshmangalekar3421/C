@@ -21,10 +21,12 @@
 
 uint8_t set_range(uint8_t reg, uint8_t start, uint8_t end) {
     // Your code here
-    while(end>=start){
-        reg |= (uint8_t)(1u<<start);
-        start++;
-    }
+    // while(end>=start){
+    //     reg |= (uint8_t)(1u<<start);
+    //     start++;
+    // }
+    uint8_t mask=(uint8_t)(((1u<<(end-start+1))-1u)<<start);
+    reg =(reg|mask);
     return reg;
 }
 
