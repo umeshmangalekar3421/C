@@ -13,7 +13,7 @@
 
 // Input: reg = 0b0000 0000 0000 0000 0000 0000 1111 1111, pos = 0, len = 8  
 // Output: 0b11111111
-Code
+
 
 #include <stdio.h>
 #include <stdint.h>
