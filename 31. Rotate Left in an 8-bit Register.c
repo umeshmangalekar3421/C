@@ -22,6 +22,7 @@
 
 uint8_t rotate_left(uint8_t reg, uint8_t n) {
     // Your code here
+    n%=8;
     uint8_t mask = (1u<<(8-n))-1u;
     mask= (mask<<n)&reg;
     reg<<=n;
