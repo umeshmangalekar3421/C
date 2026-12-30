@@ -21,7 +21,7 @@
 
 uint32_t rotate_right(uint32_t reg, uint8_t n) {
     // Your code here
-    n%=8;
+    n%=32;
 
     return (uint32_t)(reg>>n|reg<<(32u-n));
 }
